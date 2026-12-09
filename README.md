@@ -14,7 +14,6 @@
 
 </div>
 
-
 ## 🧬 about
 
 ```js
@@ -31,3 +30,28 @@ const zwe = {
   "language:: "English"
 };
 ```
+---
+## 🚀 projects
+
+<table>
+<tr>
+<td width="100%">
+
+### 🌐 Personal Portfolio
+
+My personal developer portfolio built to showcase my skills, experience, and projects.
+
+**Tech Stack:**
+
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+<img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
+
+[Live Demo ↗](https://zwezaynyi.netlify.app) · [Source Code ↗](https://github.com/ResStorvin/personal-portfolio)
+
+</td>
+</tr>
+</table>
+
+---
+
