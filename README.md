@@ -30,9 +30,7 @@ const zwe = {
   "language:: "English"
 };
 ```
-
 ---
-
 ## 🚀 projects
 
 <table>
@@ -70,11 +68,6 @@ A project focused on analyzing professional Dota 2 matches and exploring live ma
 </tr>
 </table>
 
----
-
-
----
-
 ## 🛠️ tech stack
 
 **Frontend**
@@ -92,8 +85,9 @@ A project focused on analyzing professional Dota 2 matches and exploring live ma
 **Tools & Platforms**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
 </p>
 
 ---
+
 
