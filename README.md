@@ -30,12 +30,14 @@ const zwe = {
   "language:: "English"
 };
 ```
+
 ---
+
 ## 🚀 projects
 
 <table>
 <tr>
-<td width="100%">
+<td width="50%" valign="top">
 
 ### 🌐 Personal Portfolio
 
@@ -50,8 +52,24 @@ My personal developer portfolio built to showcase my skills, experience, and pro
 [Live Demo ↗](https://zwezaynyi.netlify.app) · [Source Code ↗](https://github.com/ResStorvin/personal-portfolio)
 
 </td>
+<td width="50%" valign="top">
+
+### 🎮 Dota 2 Match Predictor
+
+A project focused on analyzing professional Dota 2 matches and exploring live match predictions through hero picks, team synergy, player form, and matchups.
+
+**Planned Features:**
+- Team and hero draft analysis
+- Hero synergy and matchup analysis
+- Player performance and form analysis
+- Live match predictions
+
+<img src="https://img.shields.io/badge/Status-In%20Planning-CFA50E?style=flat-square" />
+
+</td>
 </tr>
 </table>
 
 ---
+
 
