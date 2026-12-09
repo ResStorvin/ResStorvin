@@ -13,3 +13,21 @@
 [LinkedIn](https://linkedin.com/in/zwezanyiakacody)
 
 </div>
+
+
+## 🧬 about
+
+```js
+const zwe = {
+  "role": "Full-Stack Developer",
+  "focus": "Building modern web experiences and turning ideas into real projects",
+  "interests": [
+    "Frontend Development",
+    "Full-Stack Development",
+    "Machine Learning"
+  ],
+  "tech": ["Next.js", "React", "TypeScript", "Tailwind CSS","Python"],
+  "currently": "Improving my skills,experimenting, learning",
+  "language:: "English"
+};
+```
