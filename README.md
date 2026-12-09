@@ -9,6 +9,7 @@
 
 [Portfolio](https://zwezaynyi.netlify.app) •
 [GitHub](https://github.com/ResStorvin) •
-[Email](mailto:zwezaynyi@gmail.com)
+[Email](mailto:zwezaynyi@gmail.com) •
+[LinkedIn](https://linkedin.com/in/zwezanyiakacody)
 
 </div>
