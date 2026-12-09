@@ -1,9 +1,11 @@
 
 <div align="center">
 
-# Hi, I'm Zwe Zay Nyi 👋
+# Zwe Zay Nyi
 
-<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=18&duration=4000&pause=1200&color=CFA50E&center=true&vCenter=true&width=900&height=50&lines=Full-Stack+Developer;Building+modern+web+experiences+and+turning+ideas+into+real+projects." alt="Animated introduction" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=CFA50E&text=Full-Stack%20Developer&fontSize=28&height=60&section=header" alt="Full-Stack Developer" />
+
+<img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=16&duration=3500&pause=1200&color=CFA50E&center=true&vCenter=true&width=900&height=40&lines=Building+modern+web+experiences+and+turning+ideas+into+real+projects." alt="Animated introduction" />
 
 [Portfolio](https://zwezaynyi.netlify.app) •
 [GitHub](https://github.com/ResStorvin) •
