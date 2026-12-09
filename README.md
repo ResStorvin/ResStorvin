@@ -73,3 +73,27 @@ A project focused on analyzing professional Dota 2 matches and exploring live ma
 ---
 
 
+---
+
+## 🛠️ tech stack
+
+**Frontend**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind" />
+</p>
+
+**Backend & Database**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,postgres" />
+</p>
+
+**Tools & Platforms**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
